@@ -111,22 +111,6 @@ platform :android do
         { "year" => year, "month" => month, "day" => day, "id" => id, "type" => TYPE_FINAL }
     end
 
-<<<<<<< HEAD
-=======
-    desc "Get version type from build number"
-    private_lane :getVersionType do |options|
-        build = options[:build]
-        if build < BUILD_NUMBER_RC_START
-            type = TYPE_ALPHA
-        elsif build < BUILD_NUMBER_FINAL_START
-            type = TYPE_RC
-        else
-            type = TYPE_FINAL
-        end
-        type
-    end
-
->>>>>>> upstream/main
     desc "Generate versionCode from version components"
     private_lane :generateVersionCode do |versionComponents|
         puts "Generating version code from #{versionComponents}"

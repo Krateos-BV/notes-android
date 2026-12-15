@@ -384,7 +384,7 @@
     <string name="users_and_groups_search_provider_authority">com.nextcloud.android.providers.ÚsáideoiríAgusGrúpaíSoláthraíCuardaigh</string>
     <string name="users_and_groups_search_provider_share_with">com.nextcloud.android.providers.ÚsáideoiríAgusGrúpaíSoláthraíCuardaigh.gníomh.SHARE_WITH</string>
     <string name="version_restore_failed">Níorbh fhéidir an leagan a chur ar ais</string>
-    <string name="version_restore_failed_unsupported">Ní thacaítear le hathchóiriú leaganacha: uasghrádaigh an aip Nextcloud Files, le do thoil.</string>
+    <string name="version_restore_failed_unsupported">Ní thacaítear le hathchóiriú leaganacha: uasghrádaigh an aip Xenia Files, le do thoil.</string>
     <string name="version_restored">Leagan athchóirithe</string>
     <string name="welcome_text">Fáilte go %1$s</string>
     <string name="whats_your_status">Cad é do stádas?</string>

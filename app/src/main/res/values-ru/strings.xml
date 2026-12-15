@@ -128,18 +128,13 @@
     <string name="error_dialog_server_app_enabled">Проверьте, установлено ли на сервере приложение Заметки.</string>
     <string name="error_dialog_timeout_instance">Ответ сервера не был получен в отведённое на это время. Проверьте работоспособность сервера.</string>
     <string name="error_dialog_timeout_toggle">Проверьте ваше сетевое соединение. В некоторых случаях может помочь отключение Wi-Fi и включение его вновь.</string>
-<<<<<<< HEAD
-    <string name="error_dialog_tip_clear_storage">Вы можете очистить хранилище, открыв информацию о приложении и выбрав Хранилище → Очистить хранилище. ⚠️ Предупреждение: это удалит еще не синхронизированные заметки!</string>
-    <string name="error_dialog_tip_files_delete_storage">Если принудительная остановка не поможет, попробуйте очистить хранилище обоих приложений.</string>
-=======
     <string name="error_dialog_tip_clear_storage">Вы можете очистить хранилище, открыв информацию о приложении и выбрав Хранилище → Очистить хранилище. ⚠️ Предупреждение: это удалит ещё не синхронизированные заметки!</string>
-    <string name="error_dialog_tip_disable_battery_optimizations">Отключите оптимизацию энергопотребления для Nextcloud и приложения «Заметки».</string>
+    <string name="error_dialog_tip_disable_battery_optimizations">Отключите оптимизацию энергопотребления для XeniaCloud и приложения «Заметки».</string>
     <string name="error_dialog_tip_files_delete_storage">Если принудительная остановка не поможет, попробуйте очистить хранилище обоих приложений.</string>
-    <string name="error_dialog_tip_files_force_stop">Похоже что с вашим приложением Nextcloud что-то не так. Попробуйте принудительно остановить оба приложения Nextcloud и Nextcloud Notes. </string>
-    <string name="error_dialog_tip_files_outdated">Ваше приложение Nextcloud устарело. Установите новую версию с Play Store или F-Droid.</string>
-    <string name="error_dialog_tip_token_mismatch_clear_storage">Если проблема повторилась, попробуйте для её решения очистить хранилище обоих приложений: Nextcloud и Nextcloud Notes</string>
-    <string name="error_dialog_tip_token_mismatch_retry">Попробуйте принудительно закрыть приложение и запустить его снова. Это может быть связано с некорректным подключением к приложению Nextcloud.</string>
->>>>>>> upstream/main
+    <string name="error_dialog_tip_files_force_stop">Похоже что с вашим приложением XeniaCloud что-то не так. Попробуйте принудительно остановить оба приложения XeniaCloud и Xenia Notes. </string>
+    <string name="error_dialog_tip_files_outdated">Ваше приложение XeniaCloud устарело. Установите новую версию с Play Store или F-Droid.</string>
+    <string name="error_dialog_tip_token_mismatch_clear_storage">Если проблема повторилась, попробуйте для её решения очистить хранилище обоих приложений: XeniaCloud и Xenia Notes</string>
+    <string name="error_dialog_tip_token_mismatch_retry">Попробуйте принудительно закрыть приложение и запустить его снова. Это может быть связано с некорректным подключением к приложению XeniaCloud.</string>
     <string name="error_dialog_title">О нет, что теперь? 🙁</string>
     <string name="error_dialog_we_need_info">Требуется следующая техническая информация от вас:</string>
     <string name="error_maintenance_mode">Сервер в режиме обслуживания</string>
@@ -394,7 +389,7 @@
     <string name="users_and_groups_search_provider_authority">com.nextcloud.android.providers.UsersAndGroupsSearchProvider</string>
     <string name="users_and_groups_search_provider_share_with">com.nextcloud.android.providers.UsersAndGroupsSearchProvider.action.SHARE_WITH</string>
     <string name="version_restore_failed">Не удалось восстановить версию</string>
-    <string name="version_restore_failed_unsupported">Восстановление версий не поддерживается. Обновите приложение Nextcloud Files.</string>
+    <string name="version_restore_failed_unsupported">Восстановление версий не поддерживается. Обновите приложение Xenia Files.</string>
     <string name="version_restored">Версия восстановлена</string>
     <string name="welcome_text">Добро пожаловать в %1$s</string>
     <string name="whats_your_status">Какой у вас статус?</string>

@@ -136,15 +136,15 @@
     <string name="error_no_network">Tidak ada koneksi internet</string>
     <string name="error_setting_status_message">Kesalahan saat mengatur pesan status!</string>
     <string name="error_sync">Sinkronisasi gagal: %1$s</string>
-    <string name="error_sync_insufficient_storage">Penyimpanan Nextcloud Anda penuh. Kosongkan ruang untuk menyinkronkan perubahan Anda.</string>
+    <string name="error_sync_insufficient_storage">Penyimpanan XeniaCloud Anda penuh. Kosongkan ruang untuk menyinkronkan perubahan Anda.</string>
     <string name="error_sync_locked">Catatan sedang dibuka di aplikasi lain. Tutup catatan di aplikasi tersebut untuk menyinkronkan perubahan Anda.</string>
     <string name="error_sync_maintenance">Server dalam mode pemeliharaan. Perubahan Anda akan disinkronkan nanti.</string>
     <string name="error_sync_notes_app_unavailable">Aplikasi Notes tidak tersedia di server Anda.</string>
     <string name="error_sync_permission">Anda tidak memiliki izin untuk menyimpan catatan ini. Periksa akses Anda dan coba lagi.</string>
     <string name="error_sync_server_error">Server tidak dapat menyimpan perubahan Anda. Minta administrator Anda untuk memeriksa log.</string>
-    <string name="error_sync_server_unreachable">Tidak dapat menghubungi server Anda. Periksa koneksi Anda dan aplikasi Nextcloud Files.</string>
+    <string name="error_sync_server_unreachable">Tidak dapat menghubungi server Anda. Periksa koneksi Anda dan aplikasi Xenia Files.</string>
     <string name="error_sync_token_mismatch">Notes kehilangan akses ke akun Anda di aplikasi Files. Hapus dan tambahkan kembali akun tersebut.</string>
-    <string name="error_sync_unauthorized">Sesi masuk Anda tidak lagi valid. Masuk kembali melalui aplikasi Nextcloud Files.</string>
+    <string name="error_sync_unauthorized">Sesi masuk Anda tidak lagi valid. Masuk kembali melalui aplikasi Xenia Files.</string>
     <string name="error_synchronization">Sinkronisasi gagal</string>
     <string name="error_unknown">Terjadi kesalahan yang tidak diketahui.</string>
     <string name="failed_the_remove_share">Gagal menghapus akses berbagi</string>
@@ -311,12 +311,8 @@
     <string name="settings_notes_path_success">Folder catatan baru: %1$s</string>
     <string name="settings_prevent_screen_capture">Cegah tangkapan layar</string>
     <string name="settings_show_ecosystem_apps">Tampilkan pengalih aplikasi</string>
-<<<<<<< HEAD
-=======
-    <string name="settings_show_ecosystem_apps_summary">Saran aplikasi Nextcloud dalam judul navigasi</string>
     <string name="settings_swipe_actions">Tindakan geser</string>
     <string name="settings_swipe_actions_summary">Tandai sebagai favorit atau hapus catatan dengan menggeser</string>
->>>>>>> upstream/main
     <string name="settings_theme_title">Tema</string>
     <string name="settings_wifi_only">Sinkronkan saja pada Wi-Fi</string>
     <string name="share">Bagikan</string>
@@ -388,7 +384,7 @@
     <string name="users_and_groups_search_provider_authority">com.nextcloud.android.providers.UsersAndGroupsSearchProvider</string>
     <string name="users_and_groups_search_provider_share_with">com.nextcloud.android.providers.UsersAndGroupsSearchProvider.action.SHARE_WITH</string>
     <string name="version_restore_failed">Tidak dapat memulihkan versi</string>
-    <string name="version_restore_failed_unsupported">Pemulihan versi tidak didukung: perbarui aplikasi Nextcloud Files</string>
+    <string name="version_restore_failed_unsupported">Pemulihan versi tidak didukung: perbarui aplikasi Xenia Files</string>
     <string name="version_restored">Versi dipulihkan</string>
     <string name="welcome_text">Selamat datang di %1$s</string>
     <string name="whats_your_status">Apa status Anda?</string>
