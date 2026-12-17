@@ -103,7 +103,7 @@ class SingleNoteWidget : AppWidgetProvider() {
         }
     }
 
-    private fun getRemoteViews(
+    internal fun getRemoteViews(
         context: Context,
         pendingIntent: PendingIntent,
         serviceIntent: Intent
@@ -114,6 +114,7 @@ class SingleNoteWidget : AppWidgetProvider() {
         ).apply {
             setPendingIntentTemplate(R.id.single_note_widget_lv, pendingIntent)
             setRemoteAdapter(R.id.single_note_widget_lv, serviceIntent)
+            setEmptyView(R.id.single_note_widget_lv, R.id.widget_single_note_placeholder_tv)
         }
     }
 

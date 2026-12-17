@@ -10,7 +10,6 @@ import android.appwidget.AppWidgetManager;
 import android.content.Context;
 import android.content.Intent;
 import android.util.Log;
-import android.view.View;
 import android.widget.RemoteViews;
 import android.widget.RemoteViewsService;
 
@@ -49,9 +48,8 @@ public class SingleNoteWidgetFactory implements RemoteViewsService.RemoteViewsFa
     @Override
     public void onDataSetChanged() {
         final var data = repo.getSingleNoteWidgetData(appWidgetId);
-        final var views = new RemoteViews(context.getPackageName(), R.layout.widget_single_note);
         if (data == null) {
-            showErrorView(context, views);
+            showNoteNotFound();
             return;
         }
 
@@ -60,18 +58,13 @@ public class SingleNoteWidgetFactory implements RemoteViewsService.RemoteViewsFa
         Log.v(TAG, "Fetch note with id " + noteId);
 
         if (note == null) {
-            showErrorView(context, views);
+            showNoteNotFound();
             Log.e(TAG, "Error: note not found");
-            return;
         }
-        views.setViewVisibility(R.id.widget_single_note_placeholder_tv, View.GONE);
-
-        AppWidgetManager.getInstance(context).partiallyUpdateAppWidget(appWidgetId, views);
     }
 
-    private void showErrorView(Context context, RemoteViews views) {
-        views.setViewVisibility(R.id.single_note_widget_lv, View.GONE);
-        views.setViewVisibility(R.id.widget_single_note_placeholder_tv, View.VISIBLE);
+    private void showNoteNotFound() {
+        final var views = new RemoteViews(context.getPackageName(), R.layout.widget_single_note);
         views.setTextViewText(R.id.widget_single_note_placeholder_tv,
                 context.getString(R.string.widget_single_note_note_not_found));
 
