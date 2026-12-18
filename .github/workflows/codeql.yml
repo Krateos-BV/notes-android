@@ -66,9 +66,12 @@ jobs:
         # coverage. Remove this env once a CodeQL bundle supports Kotlin 2.4.20 (XNT-169).
         env:
           CODEQL_EXTRACTOR_JAVA_AGENT_DISABLE_KOTLIN: "true"
+        # --no-build-cache: CodeQL only analyses what is compiled during this step. With a
+        # warm Gradle build cache the compile tasks are restored instead of run, and the
+        # analysis fails with "no-source-code-seen-during-build".
         run: |
           mkdir -p "$HOME/.gradle"
           echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=512m -XX:+HeapDumpOnOutOfMemoryError" > "$HOME/.gradle/gradle.properties"
-          ./gradlew --no-daemon assembleDebug
+          ./gradlew --no-daemon --no-build-cache assembleDebug
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
