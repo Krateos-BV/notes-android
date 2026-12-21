@@ -21,16 +21,15 @@
     <string name="about_translators_transifex">Некстклауд заједница на %1$s</string>
     <string name="about_version">Тренутно користите %1$s</string>
     <string name="about_version_title">Верзија</string>
-    <string name="account_already_imported">Налог је већ увезен</string>
     <string name="account_imported">Налог је увезен.</string>
     <string name="account_not_found">Налог није нађен!</string>
     <string name="account_switch_dialog_status_fetching_error_message">Није успело добављање статуса, покушајте поново.</string>
     <string name="action_back">Назад</string>
     <string name="action_create">Нова белешка</string>
     <string name="action_edit_save">Сачувај</string>
+    <string name="action_favorite">Додаје у омиљене</string>
     <string name="action_formatting_help">Форматирање</string>
     <string name="action_note_deleted">Обрисано %1$s</string>
-    <string name="action_note_restored">Повраћено %1$s</string>
     <string name="action_search">Тражи</string>
     <string name="action_see_details">Детаљи</string>
     <string name="action_send_share">Слање/дељење</string>
@@ -39,6 +38,7 @@
     <string name="action_trashbin">Обрисане белешке</string>
     <string name="action_uncategorized">Некатегоризовано</string>
     <string name="action_undo">Опозови</string>
+    <string name="action_unfavorite">Избаци из омиљених</string>
     <string name="activities_favorite">Омиљени</string>
     <string name="activities_no_results">Још нема догађаја попут додавања, измене или дељења.</string>
     <string name="activities_title">Активности</string>
@@ -72,6 +72,7 @@
     <string name="category_movie">Филм</string>
     <string name="category_movies">Филмови</string>
     <string name="category_music">Музика</string>
+    <string name="category_name">Име категорије</string>
     <string name="category_password">Лозинка</string>
     <string name="category_passwords">Лозинке</string>
     <string name="category_play">Пусти</string>
@@ -86,7 +87,6 @@
     <string name="category_todo">Обавеза</string>
     <string name="category_todos">Обавезе</string>
     <string name="category_work">Посао</string>
-    <string name="change_category_title">Одаберите категорију</string>
     <string name="change_note_title">Промени назив белешке</string>
     <string name="choose_account">Одаберите налог</string>
     <string name="clear">Очисти</string>
@@ -113,6 +113,7 @@
     <string name="ecosystem_apps_display_more">Више</string>
     <string name="ecosystem_apps_display_talk">Разговор</string>
     <string name="email_pick_failed">Није успело бирање и-мејл адресе.</string>
+    <string name="error_action_grant_access">Одобри приступ</string>
     <string name="error_action_open_battery_settings">Подешавања батерије</string>
     <string name="error_action_open_deck_info">Отвори инфо о апликацији</string>
     <string name="error_action_open_network">Поставке мреже</string>
@@ -389,11 +390,6 @@
         <item quantity="one">Обрисана једна белешка</item>
         <item quantity="few">Обрисано %1$d белешке</item>
         <item quantity="other">Обрисано %1$d белешки</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Повраћена једна белешка</item>
-        <item quantity="few">Повраћене %1$d белешке</item>
-        <item quantity="other">Повраћено %1$d белешки</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Подели садржај %1$d белешке</item>

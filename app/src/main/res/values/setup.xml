@@ -5,8 +5,14 @@
   ~ SPDX-License-Identifier: GPL-3.0-or-later
   -->
 <resources>
+<<<<<<< HEAD
     <string name="package_id" translatable="false">eu.xeniacloud.files</string>
     <string name="account_type" translatable="false">xeniacloud</string>
+=======
+    <string name="package_id" translatable="false"></string>
+    <string name="account_type" translatable="false"></string>
+    <string name="users_and_groups_search_provider_authority" translatable="false">com.nextcloud.android.providers.UsersAndGroupsSearchProvider</string>
+>>>>>>> upstream/main
 
     <!-- Flags to enable/disable some features -->
     <bool name="is_branded_client">false</bool>

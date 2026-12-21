@@ -21,15 +21,15 @@
     <string name="about_translators_transifex">Skupnost Nextcloud na %1$s</string>
     <string name="about_version">Trenutno je v uporabi %1$s</string>
     <string name="about_version_title">Različica</string>
-    <string name="account_already_imported">Račun je že bil uvožen</string>
     <string name="account_imported">Račun je uspešno uvožen.</string>
     <string name="account_not_found">Računa ni mogoče najti!</string>
     <string name="action_back">Nazaj</string>
     <string name="action_create">Nova zabeležka</string>
+    <string name="action_delete_note">Izbriši zabeležko</string>
     <string name="action_edit_save">Shrani</string>
+    <string name="action_favorite">Dodaj med priljubljene</string>
     <string name="action_formatting_help">Oblikovanje</string>
     <string name="action_note_deleted">Izbrisano %1$s</string>
-    <string name="action_note_restored">Obnovljeno %1$s</string>
     <string name="action_search">Poišči</string>
     <string name="action_see_details">Podrobnosti</string>
     <string name="action_settings">Nastavitve</string>
@@ -37,6 +37,7 @@
     <string name="action_trashbin">Izbrisane zabeležke</string>
     <string name="action_uncategorized">Neopredeljeno</string>
     <string name="action_undo">Razveljavi</string>
+    <string name="action_unfavorite">Odstrani iz priljubljenih</string>
     <string name="activities_favorite">Priljubljeno</string>
     <string name="activities_no_results">Ni še zabeleženih dodajanj, sprememb in souporabe.</string>
     <string name="activities_title">Dejavnosti</string>
@@ -70,6 +71,7 @@
     <string name="category_movie">Video</string>
     <string name="category_movies">Video</string>
     <string name="category_music">Glasba</string>
+    <string name="category_name">me kategorije</string>
     <string name="category_password">Geslo</string>
     <string name="category_passwords">Gesla</string>
     <string name="category_play">Igrani nastop</string>
@@ -84,7 +86,6 @@
     <string name="category_todo">Naloga</string>
     <string name="category_todos">Naloge</string>
     <string name="category_work">Delo</string>
-    <string name="change_category_title">Izbor kategorije</string>
     <string name="change_note_title">Spremeni naslov zabeležke</string>
     <string name="choose_account">Izbor računa</string>
     <string name="clear">Počisti</string>
@@ -111,6 +112,7 @@
     <string name="ecosystem_apps_display_more">Več</string>
     <string name="ecosystem_apps_display_talk">Pogovor Talk</string>
     <string name="email_pick_failed">Elektronskega naslova ni mogoče izbrati.</string>
+    <string name="error_action_grant_access">Odobri dostop</string>
     <string name="error_action_open_battery_settings">Nastavitve baterije</string>
     <string name="error_action_open_deck_info">Odpri podrobnosti programa</string>
     <string name="error_action_open_network">Nastavitve omrežja</string>
@@ -356,12 +358,6 @@
         <item quantity="two">Izbrisani sta %1$d zabeležki</item>
         <item quantity="few">Izbrisane so %1$d zabeležke</item>
         <item quantity="other">Izbrisanih je %1$d zabeležk</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Obnovljena je ena zabeležka</item>
-        <item quantity="two">Obnovljeni sta %1$d zabeležki</item>
-        <item quantity="few">Obnovljene so %1$d zabeležke</item>
-        <item quantity="other">Obnovljenih je %1$d zabeležk</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Souporaba vsebine %1$d zabeležke</item>

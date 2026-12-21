@@ -20,7 +20,19 @@
 #     - labeled
 name: Auto approve sync
 on:
+<<<<<<< HEAD
   workflow_dispatch:
+=======
+  pull_request:
+    branches:
+      - master
+      - main
+    types:
+      - opened
+      - reopened
+      - synchronize
+      - labeled
+>>>>>>> upstream/main
 
 concurrency:
   group: sync-approve-${{ github.head_ref || github.run_id }}
