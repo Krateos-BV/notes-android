@@ -20,14 +20,13 @@
     <string name="about_translators_transifex">Comunidade Nextcloud in su %1$s</string>
     <string name="about_version">Immoe ses impreende %1$s</string>
     <string name="about_version_title">Versione</string>
-    <string name="account_already_imported">Su contu nch\'est giai importadu</string>
     <string name="account_not_found">Contu no agatadu!</string>
     <string name="action_back">In segus</string>
     <string name="action_create">Notas noas</string>
     <string name="action_edit_save">Sarva</string>
+    <string name="action_favorite">Agiunghe a preferidos</string>
     <string name="action_formatting_help">Formatatzione</string>
     <string name="action_note_deleted">Cantzelladu %1$s</string>
-    <string name="action_note_restored">Ripristinadu %1$s</string>
     <string name="action_search">Chirca</string>
     <string name="action_see_details">Detàllios</string>
     <string name="action_settings">Cunfiguratziones</string>
@@ -35,6 +34,7 @@
     <string name="action_trashbin">Notas cantzelladas</string>
     <string name="action_uncategorized">Sena categoria</string>
     <string name="action_undo">Annulla</string>
+    <string name="action_unfavorite">Boga·nche dae preferidos</string>
     <string name="activities_favorite">Preferidu</string>
     <string name="activities_no_results">Agiuntas, càmbios e cundivisiones: ancora peruna atzione</string>
     <string name="activities_title">Atividades</string>
@@ -65,7 +65,6 @@
     <string name="category_restaurant">Ristorante</string>
     <string name="category_tasks">Fainas</string>
     <string name="category_work">Traballu</string>
-    <string name="change_category_title">Sèbera una categoria</string>
     <string name="change_note_title">Càmbia su tìtulu de sa nota</string>
     <string name="choose_account">Sèbera contu</string>
     <string name="clear">Lìmpia</string>
@@ -89,6 +88,7 @@
     <string name="ecosystem_apps_display_files">Archìvios</string>
     <string name="ecosystem_apps_display_more">Prus</string>
     <string name="ecosystem_apps_display_talk">Faedda</string>
+    <string name="error_action_grant_access">Permite s\'atzessu</string>
     <string name="error_action_open_battery_settings">Cunfiguratzione de sa bateria</string>
     <string name="error_action_open_deck_info">Aberi informatziones aplicatzione</string>
     <string name="error_action_open_network">Cunfiguratzione de rete</string>
@@ -302,10 +302,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Deleted one note</item>
         <item quantity="other">Notas %1$d cantzelladas</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Restored one note</item>
-        <item quantity="other">Notas %1$d ripristinadas</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Cumpartzi su cuntenutu de sa%1$d nota</item>

@@ -21,16 +21,16 @@
     <string name="about_translators_transifex">%1$s دىكى Nextcloud مەھەللىسى</string>
     <string name="about_version">ھازىر %1$s ئىشلىتىۋاتىسىز</string>
     <string name="about_version_title">نەشرى</string>
-    <string name="account_already_imported">ھېسابات ئاللىبۇرۇن ئىمپورت قىلىنغان</string>
     <string name="account_imported">ھېسابات ئىمپورت قىلىندى.</string>
     <string name="account_not_found">ھېسابات تېپىلمىدى!</string>
     <string name="account_switch_dialog_status_fetching_error_message">ھالەتنى چۈشۈرۈش مەغلۇپ بولدى، قايتا سىناپ بېقىڭ</string>
     <string name="action_back">قايتىش</string>
     <string name="action_create">يېڭى خاتىرە</string>
+    <string name="action_edit_category">تۈرنى تەھرىرلەش</string>
     <string name="action_edit_save">ساقلاش</string>
+    <string name="action_favorite">ياقتۇردىغانغا قوش</string>
     <string name="action_formatting_help">فورماتلاش</string>
     <string name="action_note_deleted">%1$s ئۆچۈرۈلدى</string>
-    <string name="action_note_restored">%1$s ئەسلىگە كەلتۈرۈلدى</string>
     <string name="action_search">ئىزدەش</string>
     <string name="action_see_details">تەپسىلاتى</string>
     <string name="action_send_share">ئەۋەت / ئورتاق</string>
@@ -39,6 +39,7 @@
     <string name="action_trashbin">ئۆچۈرۈلگەن خاتىرىلەر</string>
     <string name="action_uncategorized">تۈرگە ئايرىلمىغان</string>
     <string name="action_undo">ئەمەلدىن قالدۇرۇش</string>
+    <string name="action_unfavorite">ياقتۇردىغاندىن چىقىرۋەت</string>
     <string name="activities_favorite">ئامراق</string>
     <string name="activities_no_results">قوشۇش ، ئۆزگەرتىش ۋە ھەمبەھىرلىنىش قاتارلىق پائالىيەتلەر تېخى يوق.</string>
     <string name="activities_title">پائالىيەت</string>
@@ -72,6 +73,7 @@
     <string name="category_movie">كىنو</string>
     <string name="category_movies">كىنولار</string>
     <string name="category_music">مۇزىكا</string>
+    <string name="category_name">تۈر ئىسمى</string>
     <string name="category_password">پارول</string>
     <string name="category_passwords">پارول</string>
     <string name="category_play">ئويناش</string>
@@ -86,7 +88,6 @@
     <string name="category_todo">ئىش</string>
     <string name="category_todos">ئىش</string>
     <string name="category_work">خىزمەت</string>
-    <string name="change_category_title">بىر تۈرنى تاللاڭ</string>
     <string name="change_note_title">خاتىرە نامىنى ئۆزگەرتىڭ</string>
     <string name="choose_account">ھېسابات تاللاڭ</string>
     <string name="clear">تازلا</string>
@@ -113,6 +114,7 @@
     <string name="ecosystem_apps_display_more">تېخىمۇ كۆپ</string>
     <string name="ecosystem_apps_display_talk">پاراڭ</string>
     <string name="email_pick_failed">ئېلېكترونلۇق خەت ئادرېسىنى تاللىيالمىدى.</string>
+    <string name="error_action_grant_access">زىيارەت قىلىش ھوقۇقى</string>
     <string name="error_action_open_battery_settings">باتارېيە تەڭشىكى</string>
     <string name="error_action_open_deck_info">ئەپ ئۇچۇرىنى ئېچىڭ</string>
     <string name="error_action_open_network">تور تەڭشىكى</string>
@@ -388,10 +390,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Deleted one note</item>
         <item quantity="other">%1$d خاترە ئۆچۈرۈلدى</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Restored one note</item>
-        <item quantity="other">%1$d خاتىرە ئەسلىگە كەلتۈرۈلدى</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Share content of %1$d note</item>

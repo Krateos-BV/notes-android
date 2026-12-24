@@ -21,13 +21,15 @@
     <string name="about_translators_transifex">A comunidade Nextcloud na %1$s</string>
     <string name="about_version">Atualmente, está a usar a versão %1$s</string>
     <string name="about_version_title">Versão</string>
-    <string name="account_already_imported">Conta já foi importada</string>
     <string name="account_imported">Conta importada.</string>
     <string name="account_not_found">Conta não encontrada!</string>
     <string name="account_switch_dialog_status_fetching_error_message">Não foi possível obter o status. Tente novamente.</string>
     <string name="action_back">Anterior</string>
     <string name="action_create">Nova nota</string>
+    <string name="action_delete_note">Eliminar nota</string>
+    <string name="action_edit_category">Editar categoria</string>
     <string name="action_edit_save">Guardar</string>
+    <string name="action_favorite">Adicionar aos favoritos</string>
     <string name="action_formatting_help">Formação </string>
     <string name="action_note_deleted">%1$s excluído</string>
     <string name="action_search">Pesquisar</string>
@@ -38,6 +40,7 @@
     <string name="action_trashbin">Notas eliminadas</string>
     <string name="action_uncategorized">Sem categoria </string>
     <string name="action_undo">Anular</string>
+    <string name="action_unfavorite">Remover dos favoritos</string>
     <string name="activities_favorite">Favorito</string>
     <string name="activities_no_results">Ainda sem registo de eventos, tais como adições, alterações ou partilhas.</string>
     <string name="activities_title">Atividades</string>
@@ -71,6 +74,7 @@
     <string name="category_keys">Chaves</string>
     <string name="category_movies">Filmes</string>
     <string name="category_music">Música</string>
+    <string name="category_name">Nome da categoria</string>
     <string name="category_password">Palavra-passe</string>
     <string name="category_passwords">Palavras-passe</string>
     <string name="category_play">Reproduzir</string>
@@ -85,7 +89,6 @@
     <string name="category_todo">Tarefa</string>
     <string name="category_todos">Tarefas</string>
     <string name="category_work">Emprego</string>
-    <string name="change_category_title">Escolha uma categoria </string>
     <string name="choose_account">Escolher conta</string>
     <string name="clear">Limpar</string>
     <string name="clear_status_after">Limpar mensagem de estado após</string>
@@ -111,6 +114,7 @@
     <string name="ecosystem_apps_display_more">Mais</string>
     <string name="ecosystem_apps_display_talk">Falar</string>
     <string name="email_pick_failed">Erro ao escolher endereço de email.</string>
+    <string name="error_action_grant_access">Conceder acesso</string>
     <string name="error_action_open_battery_settings">Configurações da bateria</string>
     <string name="error_action_open_deck_info">Abra as informações do Aplicativo</string>
     <string name="error_action_open_network">Configurações da rede</string>
