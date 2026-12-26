@@ -21,16 +21,18 @@
     <string name="about_translators_transifex">Nextcloudi kogukond: %1$s</string>
     <string name="about_version">Sul on hetkel kasutusel: %1$s</string>
     <string name="about_version_title">Versioon</string>
-    <string name="account_already_imported">Kasutajakonto on juba imporditud</string>
+    <string name="account_access_renewed">Ligipääs sinu  kasutajakontole on taastatud.</string>
     <string name="account_imported">Kasutajakonto on imporditud.</string>
     <string name="account_not_found">Kontot ei leidu!</string>
     <string name="account_switch_dialog_status_fetching_error_message">Oleku tuvastamine ei õnnestunud, palun proovi uuesti.</string>
     <string name="action_back">Tagasi</string>
     <string name="action_create">Uus märge</string>
+    <string name="action_delete_note">Kustuta märge</string>
+    <string name="action_edit_category">Muuda kategooriat</string>
     <string name="action_edit_save">Salvesta</string>
+    <string name="action_favorite">Lisa lemmikuks</string>
     <string name="action_formatting_help">Vorming</string>
     <string name="action_note_deleted">Kustutatud %1$s</string>
-    <string name="action_note_restored">Taastatud %1$s</string>
     <string name="action_search">Otsi</string>
     <string name="action_see_details">Üksikasjad</string>
     <string name="action_send_share">Saada või jaga</string>
@@ -39,6 +41,7 @@
     <string name="action_trashbin">Kustutatud märkmed</string>
     <string name="action_uncategorized">Määratlemata</string>
     <string name="action_undo">Võta tegevus tagasi</string>
+    <string name="action_unfavorite">Eemalda lemmikutest</string>
     <string name="activities_error">Tegevuse laadimisel tekkis viga</string>
     <string name="activities_favorite">Lemmik</string>
     <string name="activities_fetch_failed">Tegevuste laadimine ei õnnestu</string>
@@ -75,6 +78,7 @@
     <string name="category_movie">Film</string>
     <string name="category_movies">Filmid</string>
     <string name="category_music">Muusika</string>
+    <string name="category_name">Kategooria nimi</string>
     <string name="category_password">Salasõna</string>
     <string name="category_passwords">Salasõnad</string>
     <string name="category_play">Esita</string>
@@ -89,7 +93,6 @@
     <string name="category_todo">Tegemine</string>
     <string name="category_todos">Tegemised</string>
     <string name="category_work">Töö</string>
-    <string name="change_category_title">Vali kategooria</string>
     <string name="change_note_title">Muuda märkme pealkirja</string>
     <string name="choose_account">Vali kasutajakonto</string>
     <string name="clear">Tühjenda</string>
@@ -116,6 +119,7 @@
     <string name="ecosystem_apps_display_more">Veel</string>
     <string name="ecosystem_apps_display_talk">Vestlusrakendus Talk</string>
     <string name="email_pick_failed">Ei õnnestu valida e-posti aadressi</string>
+    <string name="error_action_grant_access">Luba ligipääs</string>
     <string name="error_action_open_battery_settings">Akuseadistused</string>
     <string name="error_action_open_deck_info">Näita rakenduse teavet</string>
     <string name="error_action_open_network">Võrgu seadistused</string>
@@ -136,14 +140,16 @@
     <string name="error_no_network">Võrguühendust pole</string>
     <string name="error_setting_status_message">Olekuteate lisamisel tekkis viga!</string>
     <string name="error_sync">Sünkroonimine ei õnnestunud: %1$s</string>
+    <string name="error_sync_account_removed">See kasutajakonto on XeniaCloudi failirakendusest eemaldatud. Jätkamaks sünkroonimist logi sisse sama kasutajakontoga (%1$s).</string>
     <string name="error_sync_insufficient_storage">Sinu XeniaCloudi andmeruum on täis saanud. Oma muudatuste sünkroonimiseks vabasta andmeruumi.</string>
     <string name="error_sync_locked">Märge on avatud teises rakenduses. Sulge ta seal ja saad ta siin salvestada.</string>
     <string name="error_sync_maintenance">See server on hooldusrežiimis. Sinu muudatused saavad sünkroonitud hiljem.</string>
+    <string name="error_sync_no_network">Võrguühendust pole. Sinu muudatused saavad sünkroonitud hiljem.</string>
     <string name="error_sync_notes_app_unavailable">Märkmete rakendus pole sinu serveris saadaval.</string>
     <string name="error_sync_permission">Sul puuduvad õigused selle märkme salvestamiseks. Palun kontrolli oma ligipääsuõigusi ja proovi uuesti.</string>
     <string name="error_sync_server_error">Server ei suutnud sinu muudatusi salvestada. Palu peakasutajal või haldajal logisid kontrollida.</string>
     <string name="error_sync_server_unreachable">Sinu server pole hetkel eitav. Palun kontrolli nutiseadme internetiühenduse toimimist ja XeniaCloudi failirakenduse olekut.</string>
-    <string name="error_sync_token_mismatch">Märkmete rakendus kaotas ligipääsu failirakenduses määratletud sinu kasutajakontole. Palun eemalda konto ja lisa uuesti.</string>
+    <string name="error_sync_token">Märkmete rakendus kaotas ligipääsu sinu XeniaCloudi kasutajakontole. Sünkroonimise jätkamiseks luba ligipääs uuesti.</string>
     <string name="error_sync_unauthorized">Sinu sisselogimissessioon pole enam kehtiv. Palun logi uuesti XeniaCloudi failirakenduse abil sisse.</string>
     <string name="error_synchronization">Sünkroonimine ei õnnestunud</string>
     <string name="error_unknown">Tekkinud on tundmatu viga.</string>
@@ -161,7 +167,7 @@
     <string name="formatting_help_checkboxes_body_2">1. kirje</string>
     <string name="formatting_help_checkboxes_body_3">2. kirje</string>
     <string name="formatting_help_checkboxes_title">Märkeruudud</string>
-    <string name="formatting_help_code_body_1">Laähtekoodi saab Markdowni puhul vormindada mitmel viisil. Kui kasutad lõimitud koodiblokke, siis pane ta tagurpidi ülakomade vahele („backtick ehk `“):</string>
+    <string name="formatting_help_code_body_1">Lähtekoodi saad Markdowni puhul vormindada mitmel viisil. Kui kasutad lõimitud koodiblokke, siis pane ta tagurpidi ülakomade vahele („backtick ehk `“):</string>
     <string name="formatting_help_code_body_2">Markdown-vorming toetab ka lähtekoodi kuvamist nii, et ta paikneb mitmel real ilma taandreata („code fencing“):</string>
     <string name="formatting_help_code_body_3">Kui sa soovid kasutada süntaksi esiletõstmist, siis kaasa see keel:</string>
     <string name="formatting_help_code_title">Kood</string>
@@ -336,9 +342,9 @@
     <string name="share_password_dialog_fragment_skip">Jäta vahele</string>
     <string name="share_password_title">Kaitstud salasõnaga</string>
     <string name="share_permission_can_edit">Võib muuta</string>
-    <string name="share_permission_file_drop">Failiedastus</string>
+    <string name="share_permission_file_drop">Failiedastus ja üleslaadimine</string>
     <string name="share_permission_file_request">Failipäring</string>
-    <string name="share_permission_secure_file_drop">Turvaline failiedastus</string>
+    <string name="share_permission_secure_file_drop">Turvaline failiedastus ja üleslaadimine</string>
     <string name="share_permission_unknown">Teadmata</string>
     <string name="share_permission_view_only">Ainult vaatamine</string>
     <string name="share_permissions">Jaga õigusi</string>
@@ -408,10 +414,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Üks märge on kustutatud</item>
         <item quantity="other">%1$d märget on kustutatud</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Üks märge on taastatud</item>
-        <item quantity="other">%1$d märget on taastatud</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Jaga %1$d märkme sisu</item>

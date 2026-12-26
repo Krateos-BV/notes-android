@@ -21,16 +21,16 @@
     <string name="about_translators_transifex">„Nextcloud“ bendruomenė, esanti %1$s</string>
     <string name="about_version">Šiuo metu naudojate %1$s</string>
     <string name="about_version_title">Versija</string>
-    <string name="account_already_imported">Paskyra jau buvo importuota</string>
     <string name="account_imported">Paskyra importuota.</string>
     <string name="account_not_found">Paskyra nerasta!</string>
     <string name="account_switch_dialog_status_fetching_error_message">Nepavyko gauti būsenos, bandykite dar kartą.</string>
     <string name="action_back">Atgal</string>
     <string name="action_create">Nauji užrašai</string>
+    <string name="action_edit_category">Redaguoti kategoriją</string>
     <string name="action_edit_save">Įrašyti</string>
+    <string name="action_favorite">Pridėti į mėgstamus</string>
     <string name="action_formatting_help">Formatavimas</string>
     <string name="action_note_deleted">%1$s ištrinta</string>
-    <string name="action_note_restored">%1$s atkurta</string>
     <string name="action_search">Ieškoti</string>
     <string name="action_see_details">Išsamiau</string>
     <string name="action_send_share">Siųsti/bendrinti</string>
@@ -39,6 +39,7 @@
     <string name="action_trashbin">Ištrinti užrašai</string>
     <string name="action_uncategorized">Nekategorizuotas</string>
     <string name="action_undo">Atšaukti</string>
+    <string name="action_unfavorite">Šalinti iš mėgstamiausių</string>
     <string name="activities_favorite">Mėgstamas</string>
     <string name="activities_no_results">Nėra įvykių susijusių su papildymais, pakeitimais ar bendrinimais.</string>
     <string name="activities_title">Veiklos</string>
@@ -73,6 +74,7 @@
     <string name="category_movie">Filmas</string>
     <string name="category_movies">Filmai</string>
     <string name="category_music">Muzika</string>
+    <string name="category_name">Kategorijos pavadinimas</string>
     <string name="category_password">Slaptažodis</string>
     <string name="category_passwords">Slaptažodžiai</string>
     <string name="category_play">Atkurti</string>
@@ -87,7 +89,6 @@
     <string name="category_todo">Užduotis</string>
     <string name="category_todos">Užduotys</string>
     <string name="category_work">Darbas</string>
-    <string name="change_category_title">Pasirinkite kategoriją</string>
     <string name="change_note_title">Pakeisti užrašo pavadinimą</string>
     <string name="choose_account">Parinkti paskyrą</string>
     <string name="clear">Išvalyti</string>
@@ -114,6 +115,7 @@
     <string name="ecosystem_apps_display_more">Daugiau</string>
     <string name="ecosystem_apps_display_talk">„Pokalbiai“</string>
     <string name="email_pick_failed">Nepavyko pasirinkti el. pašto adreso.</string>
+    <string name="error_action_grant_access">Suteikti prieigą</string>
     <string name="error_action_open_battery_settings">Akumuliatoriaus nustatymai</string>
     <string name="error_action_open_deck_info">Atidaryti programėlės informaciją</string>
     <string name="error_action_open_network">Tinklo nustatymai</string>
@@ -401,12 +403,6 @@
         <item quantity="few">Ištrinti %1$d užrašai</item>
         <item quantity="many">Ištrinta %1$d užrašų</item>
         <item quantity="other">Ištrinti %1$d užrašai</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Atkurtas vienas užrašas</item>
-        <item quantity="few">Atkurti %1$d užrašai</item>
-        <item quantity="many">Atkurta %1$d užrašų</item>
-        <item quantity="other">Atkurti %1$d užrašai</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Bendrinti %1$d užrašo turinį</item>

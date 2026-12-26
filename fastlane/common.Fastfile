@@ -42,6 +42,7 @@ platform :android do
     
     desc "Release phase 2: checks, tag, create GH release, upload to appstores"
 	lane :releasePhase2 do
+		ensure_git_status_clean(show_uncommitted_changes: true)
 		versionInfo = getVersionInfo()
 		versionComponents = parseVersionCode(versionInfo)
 		checkReleasable(versionComponents)

@@ -21,15 +21,15 @@
     <string name="about_translators_transifex">Η κοινότητα του Nextcloud στο %1$s</string>
     <string name="about_version">Αυτή τη στιγμή χρησιμοποιείτε %1$s</string>
     <string name="about_version_title">Έκδοση</string>
-    <string name="account_already_imported">Ο λογαριασμός έχει εισαχθεί ήδη</string>
     <string name="account_imported">Έγινε εισαγωγή του Λογαριασμού</string>
     <string name="account_not_found">Δεν βρέθηκε λογαριασμός!</string>
     <string name="action_back">Πίσω</string>
     <string name="action_create">Νέα σημείωση</string>
+    <string name="action_edit_category">Επεξεργασία κατηγορίας</string>
     <string name="action_edit_save">Αποθήκευση</string>
+    <string name="action_favorite">Προσθήκη στα αγαπημένα</string>
     <string name="action_formatting_help">Διαμόρφωση σε εξέλιξη</string>
     <string name="action_note_deleted">Διεγραμμένα %1$s</string>
-    <string name="action_note_restored">Επαναφέρθηκαν %1$s</string>
     <string name="action_search">Ψάχνει</string>
     <string name="action_see_details">Λεπτομέρειες</string>
     <string name="action_settings">Ρυθμίσεις</string>
@@ -37,6 +37,7 @@
     <string name="action_trashbin">Διεγραμμένες σημειώσεις</string>
     <string name="action_uncategorized">Μή-κατηγοριοποιημένα</string>
     <string name="action_undo">Αναίρεση</string>
+    <string name="action_unfavorite">Αφαίρεση από τα αγαπημένα</string>
     <string name="activities_favorite">Αγαπημένο</string>
     <string name="activities_no_results">Δεν υπάρχουν ακόμη συμβάντα όπως προσθήκες, αλλαγές και κοινοποιήσεις.</string>
     <string name="activities_title">Δραστηριότητες</string>
@@ -68,6 +69,7 @@
     <string name="category_movie">Ταινία</string>
     <string name="category_movies">Ταινίες</string>
     <string name="category_music">Μουσική</string>
+    <string name="category_name">Όνομα κατηγορίας</string>
     <string name="category_password">Συνθηματικό</string>
     <string name="category_passwords">Συνθηματικά</string>
     <string name="category_play">Αναπαραγωγή</string>
@@ -79,7 +81,6 @@
     <string name="category_restaurants">Εστιατόρια</string>
     <string name="category_tasks">Εργασίες</string>
     <string name="category_work">Εργασία</string>
-    <string name="change_category_title">Επιλογή κατηγορίας</string>
     <string name="change_note_title">Αλλαγή τίτλου σημείωσης</string>
     <string name="choose_account">Επιλογή λογαριασμού</string>
     <string name="clear">Εκκαθάριση</string>
@@ -105,6 +106,7 @@
     <string name="ecosystem_apps_display_files">Αρχεία</string>
     <string name="ecosystem_apps_display_more">Περισσότερα</string>
     <string name="ecosystem_apps_display_talk">Talk</string>
+    <string name="error_action_grant_access">Παροχή πρόσβασης</string>
     <string name="error_action_open_battery_settings">Ρυθμίσεις μπαταρίας</string>
     <string name="error_action_open_deck_info">Πληροφορίες εφαρμογής</string>
     <string name="error_action_open_network">Ρυθμίσεις δικτύου</string>
@@ -337,10 +339,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Διαγράφηκε μία σημείωση</item>
         <item quantity="other">Διαγράφηκαν %1$d σημειώσεις</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Επαναφέρθηκε μία σημείωση</item>
-        <item quantity="other">Επαναφέρθηκαν %1$dσημειώσεις</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Διαμοιρασμός περιεχομένου %1$d σημείωσης</item>

@@ -21,16 +21,15 @@
     <string name="about_translators_transifex">Nextcloud közösség a %1$s</string>
     <string name="about_version">Jelenleg ezt a verziót használja: %1$s</string>
     <string name="about_version_title">Verzió</string>
-    <string name="account_already_imported">A fiók már importálásra került</string>
     <string name="account_imported">Fiók importálva.</string>
     <string name="account_not_found">A fiók nem található!</string>
     <string name="account_switch_dialog_status_fetching_error_message">Nem sikerült lekérni az állapotot, próbálja újra.</string>
     <string name="action_back">Vissza</string>
     <string name="action_create">Új jegyzet</string>
     <string name="action_edit_save">Mentés</string>
+    <string name="action_favorite">Hozzáadás a kedvencekhez</string>
     <string name="action_formatting_help">Formázás</string>
     <string name="action_note_deleted">%1$s törölve</string>
-    <string name="action_note_restored">%1$s visszaállítva</string>
     <string name="action_search">Keresés</string>
     <string name="action_see_details">Részletek</string>
     <string name="action_send_share">Küldés/megosztás</string>
@@ -39,6 +38,7 @@
     <string name="action_trashbin">Törölt jegyzetek</string>
     <string name="action_uncategorized">Kategorizálatlan</string>
     <string name="action_undo">Visszavonás</string>
+    <string name="action_unfavorite">Eltávolítás a kedvencek közül</string>
     <string name="activities_favorite">Kedvenc</string>
     <string name="activities_no_results">Még nincsenek események, mint a hozzáadások, módosítások és megosztások.</string>
     <string name="activities_title">Tevékenységek</string>
@@ -73,6 +73,7 @@
     <string name="category_movie">Film</string>
     <string name="category_movies">Filmek</string>
     <string name="category_music">Zene</string>
+    <string name="category_name">Kategórianév</string>
     <string name="category_password">Jelszó</string>
     <string name="category_passwords">Jelszavak</string>
     <string name="category_play">Színdarab</string>
@@ -87,7 +88,6 @@
     <string name="category_todo">Teendő</string>
     <string name="category_todos">Teendők</string>
     <string name="category_work">Munkahelyi</string>
-    <string name="change_category_title">Válasszon kategóriát</string>
     <string name="change_note_title">Jegyzet címének módosítása</string>
     <string name="choose_account">Válasszon fiókot</string>
     <string name="clear">Törlés</string>
@@ -114,6 +114,7 @@
     <string name="ecosystem_apps_display_more">Továbbiak</string>
     <string name="ecosystem_apps_display_talk">Beszélgetés</string>
     <string name="email_pick_failed">Az e-mail-cím kiválasztása sikertelen.</string>
+    <string name="error_action_grant_access">Hozzáférés megadása</string>
     <string name="error_action_open_battery_settings">Akkumulátorbeállítások</string>
     <string name="error_action_open_deck_info">Alkalmazásinformációk megnyitása</string>
     <string name="error_action_open_network">Hálózati beállítások</string>
@@ -394,10 +395,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Egy jegyzetet törölve</item>
         <item quantity="other">%1$d jegyzet törölve</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Egy jegyzet visszaállítva</item>
-        <item quantity="other">%1$d jegyzet visszaállítva</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">%1$d jegyzet tartalmának megosztása</item>

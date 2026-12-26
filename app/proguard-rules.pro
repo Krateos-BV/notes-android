@@ -45,3 +45,7 @@
 
 # Markwon's optional GIF plugin is compiled against android-gif-drawable, which this app does not ship.
 -dontwarn pl.droidsonroids.gif.**
+
+# android-library references annotations and an SLF4J binding that are not on the runtime classpath.
+-dontwarn edu.umd.cs.findbugs.annotations.**
+-dontwarn org.slf4j.impl.StaticLoggerBinder
