@@ -21,15 +21,14 @@
     <string name="about_translators_transifex">Nextcloud-fellesskapet på %1$s</string>
     <string name="about_version">Du bruker forøyeblikket %1$s</string>
     <string name="about_version_title">Versjon</string>
-    <string name="account_already_imported">Kontoen har allerede blitt importert</string>
     <string name="account_imported">Konto importert.</string>
     <string name="account_not_found">Konto ble ikke funnet!</string>
     <string name="action_back">Tilbake</string>
     <string name="action_create">Nytt notat</string>
     <string name="action_edit_save">Lagre</string>
+    <string name="action_favorite">Legg til favoritter</string>
     <string name="action_formatting_help">Formatering</string>
     <string name="action_note_deleted">Slettet %1$s</string>
-    <string name="action_note_restored">Gjennopprettet %1$s</string>
     <string name="action_search">Søk</string>
     <string name="action_see_details">Detaljer</string>
     <string name="action_send_share">Send/del</string>
@@ -38,6 +37,7 @@
     <string name="action_trashbin">Slettede notat</string>
     <string name="action_uncategorized">Ukategorisert</string>
     <string name="action_undo">Angre</string>
+    <string name="action_unfavorite">Fjern fra favoritter</string>
     <string name="activities_favorite">Favoritt</string>
     <string name="activities_no_results">Ingen hendelser som tillegg, endringer eller delinger enda.</string>
     <string name="activities_title">Aktiviteter</string>
@@ -71,6 +71,7 @@
     <string name="category_movie">Film</string>
     <string name="category_movies">Filmer</string>
     <string name="category_music">Musikk</string>
+    <string name="category_name">Kategorinavn</string>
     <string name="category_password">Passord</string>
     <string name="category_passwords">Passord</string>
     <string name="category_play">Spill</string>
@@ -85,7 +86,6 @@
     <string name="category_todo">Gjøremål</string>
     <string name="category_todos">Gjøremål</string>
     <string name="category_work">Arbeid</string>
-    <string name="change_category_title">Velg kategori</string>
     <string name="change_note_title">Endre tittel på notat</string>
     <string name="choose_account">Velg konto</string>
     <string name="clear">Tøm</string>
@@ -112,6 +112,7 @@
     <string name="ecosystem_apps_display_more">Mer</string>
     <string name="ecosystem_apps_display_talk">Samtale</string>
     <string name="email_pick_failed">Valg av e-postadresse feilet</string>
+    <string name="error_action_grant_access">Gi tilgang</string>
     <string name="error_action_open_battery_settings">Batteri innstillinger</string>
     <string name="error_action_open_deck_info">Åpne App info</string>
     <string name="error_action_open_network">Nettverksinnstillinger</string>
@@ -371,10 +372,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Slettet ett notat</item>
         <item quantity="other">Slettet %1$d notater</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Gjenopprettet ett notat</item>
-        <item quantity="other">Gjenopprettet %1$d notater</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Del innhold i %1$d notat</item>

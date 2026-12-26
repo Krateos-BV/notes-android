@@ -21,16 +21,16 @@
     <string name="about_translators_transifex">Jamii ya Nextcloud juu ya %1$s</string>
     <string name="about_version">Sasa unatumia %1$s</string>
     <string name="about_version_title">Toleo</string>
-    <string name="account_already_imported">Akaunti tayari imeingizwa</string>
     <string name="account_imported">Akaunti imeingizwa.</string>
     <string name="account_not_found">Akaunti haipo</string>
     <string name="account_switch_dialog_status_fetching_error_message">Imeshindwa kuleta hali, tafadhali jaribu tena.</string>
     <string name="action_back">Rudi</string>
     <string name="action_create">Dokezo jipya</string>
+    <string name="action_edit_category">Edit category</string>
     <string name="action_edit_save">Hifadhi</string>
+    <string name="action_favorite">Ongeza kwenye vipendwa</string>
     <string name="action_formatting_help">Inaumbiza</string>
     <string name="action_note_deleted">Imefutwa %1$s</string>
-    <string name="action_note_restored">Imehifadhiwa %1$s</string>
     <string name="action_search">Tafuta</string>
     <string name="action_see_details">Maelezo ya kina</string>
     <string name="action_send_share">Tuma/ shiriki</string>
@@ -39,6 +39,7 @@
     <string name="action_trashbin">Futa madokezo</string>
     <string name="action_uncategorized">Haitambuliki</string>
     <string name="action_undo">Tendua</string>
+    <string name="action_unfavorite">Ondoa kutoka katika vipendwa</string>
     <string name="activities_favorite">Kipendwa</string>
     <string name="activities_no_results">Bado hakuna matukio kama vile nyongeza, mabadiliko na kushirikiwa.</string>
     <string name="activities_title">Shughuli</string>
@@ -87,7 +88,6 @@
     <string name="category_todo">Ya kufanya</string>
     <string name="category_todos">Vya kufanya</string>
     <string name="category_work">Kazi</string>
-    <string name="change_category_title">Chagua kipengele</string>
     <string name="change_note_title">Badilisha kichwa cha dokezo</string>
     <string name="choose_account">Chagua akaunti</string>
     <string name="clear">Futa</string>
@@ -114,6 +114,7 @@
     <string name="ecosystem_apps_display_more">Zaidi</string>
     <string name="ecosystem_apps_display_talk">Talk</string>
     <string name="email_pick_failed">Imeshindwa kuchagua anwani ya barua pepe.</string>
+    <string name="error_action_grant_access">Toa ufikiaji</string>
     <string name="error_action_open_battery_settings">Mipangilio ya betri</string>
     <string name="error_action_open_deck_info">Fungua taarifa za program</string>
     <string name="error_action_open_network">Mipangilio ya mtandao</string>
@@ -390,10 +391,6 @@
     <plurals name="bulk_notes_deleted">
         <item quantity="one">Deleted one note</item>
         <item quantity="other">Imefuta %1$d madokezo</item>
-    </plurals>
-    <plurals name="bulk_notes_restored">
-        <item quantity="one">Restored one note</item>
-        <item quantity="other">Imehifadhi %1$d madokezo</item>
     </plurals>
     <plurals name="share_multiple">
         <item quantity="one">Share content of %1$d note</item>
