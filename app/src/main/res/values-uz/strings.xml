@@ -364,4 +364,5 @@
     <plurals name="remove_account_message">
         <item quantity="other"> %1$s akkauntni oʻchirish qayta tiklanmaydigan %2$d sinxronlashtirilmagan oʻzgarishlarni ham oʻchirib tashlaydi.</item>
     </plurals>
+    <string name="delete_share">Delete share</string>
 </resources>

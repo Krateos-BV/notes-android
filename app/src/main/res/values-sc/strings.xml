@@ -311,4 +311,5 @@
         <item quantity="one">Boghende su contu %1$s s\'at a cantzellare puru sa modìfica non sincronizada.</item>
         <item quantity="other">Boghende su contu %1$s s\'ant a cantzellare puru %2$dmodìficas non sincronizadas.</item>
     </plurals>
+    <string name="activity_chooser_send_file_title">Send</string>
 </resources>

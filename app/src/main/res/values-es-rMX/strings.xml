@@ -241,4 +241,6 @@
         <item quantity="many">%d seleccionados</item>
         <item quantity="other">%d seleccionados</item>
     </plurals>
-    </resources>
+        <string name="action_note_deleted">Eliminado %1$s</string>
+    <string name="category_food">Comida</string>
+</resources>

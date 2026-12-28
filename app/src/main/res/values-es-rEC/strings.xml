@@ -356,4 +356,7 @@
         <item quantity="many">Eliminar la cuenta %1$s también eliminará %2$d cambios no sincronizados irrecuperables.</item>
         <item quantity="other">Eliminar la cuenta %1$s también eliminará %2$d cambios no sincronizados irrecuperables.</item>
     </plurals>
+    <string name="action_unfavorite">Quitar de favoritos</string>
+    <string name="delete_share">Delete share</string>
+    <string name="note_share_detail_activity_common_next">Siguiente</string>
 </resources>

@@ -118,7 +118,7 @@
     <string name="ecosystem_apps_display_more">Mais</string>
     <string name="ecosystem_apps_display_talk">Talk</string>
     <string name="email_pick_failed">Falha ao escolher o endereço de e-mail.</string>
-    <string name="error_action_grant_access">Garantir acesso</string>
+    <string name="error_action_grant_access">Conceder acesso</string>
     <string name="error_action_open_battery_settings">Configurações da bateria</string>
     <string name="error_action_open_deck_info">Abra as informações do Aplicativo</string>
     <string name="error_action_open_network">Configurações da rede</string>
@@ -424,4 +424,8 @@
         <item quantity="many">A remoção da conta %1$s também excluirá irrecuperavelmente %2$d alterações não sincronizadas.</item>
         <item quantity="other">A remoção da conta %1$s também excluirá irrecuperavelmente %2$d alterações não sincronizadas.</item>
     </plurals>
+    <string name="account_access_renewed">O acesso à sua conta foi renovado.</string>
+    <string name="error_sync_account_removed">Esta conta foi removida do aplicativo XeniaCloud Arquivos. Faça login novamente com a mesma conta (%1$s) para continuar a sincronização.</string>
+    <string name="error_sync_no_network">Não há conexão com a rede. Suas alterações serão sincronizadas posteriormente.</string>
+    <string name="error_sync_token">O aplicativo “Notas” perdeu o acesso à sua conta do XeniaCloud. Conceda acesso novamente para continuar a sincronização.</string>
 </resources>
