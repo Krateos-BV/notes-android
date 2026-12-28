@@ -356,4 +356,5 @@
         <item quantity="one">Премахването на профил %1$s ще изтрие и невъзстановимите едно несинхронизирани промени.</item>
         <item quantity="other">Премахването на профил %1$sще изтрие и невъзстановимите%2$d несинхронизирани промени.</item>
     </plurals>
+    <string name="delete_share">Delete share</string>
 </resources>
