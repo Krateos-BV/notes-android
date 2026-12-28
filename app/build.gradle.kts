@@ -14,7 +14,7 @@ plugins {
     id("com.google.devtools.ksp")
 }
 
-val conscryptFlavors = listOf("generic", "dev", "qa")
+val conscryptFlavors = listOf("fdroid", "dev", "qa")
 
 android {
     namespace = "it.niedermann.owncloud.notes"
