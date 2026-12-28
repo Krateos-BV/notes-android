@@ -239,4 +239,6 @@
         <item quantity="one">%d na seleición</item>
         <item quantity="other">%d na seleición</item>
     </plurals>
-    </resources>
+        <string name="action_note_deleted">Desanicióse %1$s</string>
+    <string name="simple_other">Otra</string>
+</resources>

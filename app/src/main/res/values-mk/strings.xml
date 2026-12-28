@@ -218,4 +218,5 @@
         <item quantity="one">%d означено</item>
         <item quantity="other">%d означени</item>
     </plurals>
-    </resources>
+        <string name="action_note_deleted">Избришана %1$s</string>
+</resources>

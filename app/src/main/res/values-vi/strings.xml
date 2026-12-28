@@ -328,4 +328,6 @@
     <plurals name="remove_account_message">
         <item quantity="other">Việc xoá tài khoản %1$s cũng sẽ xoá %2$d thay đổi chưa được đồng bộ hoá và không thể phục hồi.</item>
     </plurals>
+    <string name="action_favorite">Thêm vào mục ưa thích</string>
+    <string name="action_unfavorite">Xóa khỏi mục ưa thích</string>
 </resources>
